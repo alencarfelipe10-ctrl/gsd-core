@@ -1,3 +1,4 @@
+// docs-guard-exempt: 'docs/adr/0174-...md' and 'docs/' are synthetic fixture path/prefix values, never read as content.
 'use strict';
 
 const { describe, test } = require('node:test');

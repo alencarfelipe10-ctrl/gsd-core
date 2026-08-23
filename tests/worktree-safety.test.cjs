@@ -1,3 +1,4 @@
+// docs-guard-exempt: 'docs/SUMMARY.md' is a synthetic fixture path and a predicate-check literal (isSummaryArtifactRelPath), never read as content.
 'use strict';
 
 /**
